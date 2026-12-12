@@ -29,6 +29,12 @@ go.work.sum
 # env file
 .env
 
+# Node
+node_modules/
+dist/
+*.local
+.angular/
+
 # Editor/IDE
 # .idea/
 # .vscode/
